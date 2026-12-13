@@ -10,6 +10,10 @@ brain-tumor-mri-dataset (masoudnickparvar) for the 4-class task: glioma,
 meningioma, pituitary, no tumour. The paper reports 96.05% test accuracy and
 97.27% validation accuracy.
 
+## Built with
+
+Python, TensorFlow and Keras, scikit-learn for the metrics, Jupyter notebooks.
+
 ## Read this first
 
 I would rather you learn these four things from me than find them yourself.
